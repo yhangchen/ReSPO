@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" font-family="Palatino, Georgia, serif" font-size="26" text-anchor="middle" fill="#222a35">
+ <defs>
+  <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#485460" d="M0 0L8 4L0 8Z"/></marker>
+ </defs>
+ <rect width="720" height="400" fill="white"/>
+ <g transform="translate(0 14)">
+ <text x="184" y="44" fill="#296bbb" font-size="35" font-weight="700">Positive advantage</text>
+ </g>
+ <g transform="translate(0 32)">
+ <rect x="25" y="72" width="318" height="152" fill="#f8fafc" stroke="none" stroke-width="2"/>
+ <rect x="25" y="72" width="125" height="152" fill="#e2efff" stroke="none" stroke-width="2"/>
+ <text x="88" y="116" fill="#296bbb" font-size="28" font-weight="700">Preserve</text>
+ <path d="M61 197v-53m-8 10l8 -10 8 10" fill="none" stroke="#296bbb" stroke-width="4"/>
+ <path d="M87 197v-53m-8 10l8 -10 8 10" fill="none" stroke="#296bbb" stroke-width="4"/>
+ <path d="M113 197v-53m-8 10l8 -10 8 10" fill="none" stroke="#296bbb" stroke-width="4"/>
+ <rect x="218" y="72" width="125" height="152" fill="#fce7e5" stroke="none" stroke-width="2"/>
+ <text x="281" y="116" fill="#c24c45" font-size="28" font-weight="700">Suppress</text>
+ <path d="M254 145v35m-8 -10l8 10 8 -10M244 193h20" fill="none" stroke="#c24c45" stroke-width="4"/>
+ <path d="M280 145v35m-8 -10l8 10 8 -10M270 193h20" fill="none" stroke="#c24c45" stroke-width="4"/>
+ <path d="M306 145v35m-8 -10l8 10 8 -10M296 193h20" fill="none" stroke="#c24c45" stroke-width="4"/>
+ <path d="M25 224h320" fill="none" stroke="#485460" stroke-width="2" marker-end="url(#arrow)"/>
+ <path d="M184 218v12" fill="none" stroke="#222a35" stroke-width="2"/>
+ <text x="84" y="255" fill="#222a35" font-size="31" font-weight="400">Low</text>
+ <text x="184" y="255" fill="#222a35" font-size="31" font-weight="400">1</text>
+ <text x="282" y="255" fill="#222a35" font-size="31" font-weight="400">High</text>
+ </g>
+ <g transform="translate(0 14)">
+ <text x="536" y="44" fill="#c24c45" font-size="35" font-weight="700">Negative advantage</text>
+ </g>
+ <g transform="translate(0 32)">
+ <rect x="377" y="72" width="318" height="152" fill="#f8fafc" stroke="none" stroke-width="2"/>
+ <rect x="377" y="72" width="125" height="152" fill="#fce7e5" stroke="none" stroke-width="2"/>
+ <text x="440" y="116" fill="#c24c45" font-size="28" font-weight="700">Suppress</text>
+ <path d="M413 145v35m-8 -10l8 10 8 -10M403 193h20" fill="none" stroke="#c24c45" stroke-width="4"/>
+ <path d="M439 145v35m-8 -10l8 10 8 -10M429 193h20" fill="none" stroke="#c24c45" stroke-width="4"/>
+ <path d="M465 145v35m-8 -10l8 10 8 -10M455 193h20" fill="none" stroke="#c24c45" stroke-width="4"/>
+ <rect x="570" y="72" width="125" height="152" fill="#fce7e5" stroke="none" stroke-width="2"/>
+ <text x="633" y="116" fill="#c24c45" font-size="28" font-weight="700">Suppress</text>
+ <path d="M606 145v35m-8 -10l8 10 8 -10M596 193h20" fill="none" stroke="#c24c45" stroke-width="4"/>
+ <path d="M632 145v35m-8 -10l8 10 8 -10M622 193h20" fill="none" stroke="#c24c45" stroke-width="4"/>
+ <path d="M658 145v35m-8 -10l8 10 8 -10M648 193h20" fill="none" stroke="#c24c45" stroke-width="4"/>
+ <path d="M377 224h320" fill="none" stroke="#485460" stroke-width="2" marker-end="url(#arrow)"/>
+ <path d="M536 218v12" fill="none" stroke="#222a35" stroke-width="2"/>
+ <text x="436" y="255" fill="#222a35" font-size="31" font-weight="400">Low</text>
+ <text x="536" y="255" fill="#222a35" font-size="31" font-weight="400">1</text>
+ <text x="634" y="255" fill="#222a35" font-size="31" font-weight="400">High</text>
+ </g>
+ <g transform="translate(0 65)">
+ <text x="360" y="299" fill="#222a35" font-size="32" font-weight="400">Sequence importance ratio</text>
+ </g>
+</svg>
